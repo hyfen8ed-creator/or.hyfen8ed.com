@@ -1,4 +1,4 @@
-const CACHE_NAME = 'or-hyfen8ed-v1';
+const CACHE_NAME = 'or-hyfen8ed-v2';
 const ASSETS = ['/', '/index.html', '/manifest.json', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png', '/favicon.png', '/firebase-config.js'];
 
 self.addEventListener('install', (event) => {
